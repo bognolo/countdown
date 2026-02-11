@@ -1,0 +1,10 @@
+{
+    "name": "Countdown",
+    "description": "Countdown to a date.",
+    "uuid": "countdown@0x1d47ed",
+    "settings-schema": "org.gnome.shell.extensions.countdown",
+    "version": 1,
+    "shell-version": [
+        "49"
+    ]
+}

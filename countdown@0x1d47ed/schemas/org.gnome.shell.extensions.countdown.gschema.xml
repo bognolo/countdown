@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+    <schema id="org.gnome.shell.extensions.countdown" path="/org/gnome/shell/extensions/countdown/">
+        <key name="left-padding" type="i">
+            <default>30</default>
+        </key>
+        <key name="right-padding" type="i">
+            <default>30</default>
+        </key>
+        <key name="extension-place" type="s">
+            <default>'left'</default>
+        </key>
+        <key name="extension-index" type="i">
+            <default>2</default>
+        </key>
+        <key name="target-day" type="i">
+            <default>1</default>
+        </key>
+        <key name="target-month" type="i">
+            <default>1</default>
+        </key>
+        <key name="target-year" type="i">
+            <default>2026</default>
+        </key>
+        <key name="show-seconds" type="b">
+            <default>false</default>
+        </key>
+        <key name="prefix" type="s">
+            <default>'Countdown'</default>
+        </key>
+    </schema>
+</schemalist>
